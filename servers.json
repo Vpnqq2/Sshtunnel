@@ -22,26 +22,26 @@
       "flagUrl": "https://raw.githubusercontent.com/Vpnqq2/Sshtunnel/refs/heads/main/NL.png"
     },
     {
-      "name": "FRANCE SP",
+      "name": "NETHERLANDS SP",
       "countryCode": "NL",
-      "sshHost": "213.226.68.27",
-      "sshPort": 443,
-      "sshUsername": "sshmax-iptapper6",
+      "sshHost": "212.129.0.35",
+      "sshPort": 8443,
+      "sshUsername": "sshkit-5231065783",
       "sshPassword": "mo1234",
       "sshKeyContent": "",
       "sshKeyFileName": "",
       "tlsEnabled": true,
       "sniHost": "link.snapchat.com",
       "tlsVerify": false,
-      "flagUrl": "https://raw.githubusercontent.com/Vpnqq2/Sshtunnel/refs/heads/main/bl.png"
+      "flagUrl": "https://raw.githubusercontent.com/Vpnqq2/Sshtunnel/refs/heads/main/NL.png"
     },
     
     {
       "name": "SINGAPORE SP",
       "countryCode": "NL",
-      "sshHost": "146.19.196.142",
-      "sshPort": 443,
-      "sshUsername": "sshmax-iptappersg5",
+      "sshHost": "103.253.24.237",
+      "sshPort": 8443,
+      "sshUsername": "sshkit-5231065783",
       "sshPassword": "mo1234",
       "sshKeyContent": "",
       "sshKeyFileName": "",
