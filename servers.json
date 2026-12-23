@@ -6,7 +6,7 @@
       "name": "NETHERLANDS YT",
       "countryCode": "NL",
       "sshHost": "212.129.0.35",
-      "sshPort": 442,
+      "sshPort": 80,
       "sshUsername": "sshkit-5231065783",
       "sshPassword": "mo1234",
       "sshKeyContent": "",
